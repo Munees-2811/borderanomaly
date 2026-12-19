@@ -1,0 +1,360 @@
+{
+  "dataset": "UCSD Ped2",
+  "fps": 10.0,
+  "nativeWidth": 360,
+  "nativeHeight": 240,
+  "trainClips": 16,
+  "trainFrames": 2550,
+  "testClips": 12,
+  "testFrames": 2010,
+  "clips": [
+    {
+      "id": "Test001",
+      "slug": "test001",
+      "camera": "CAM 01",
+      "frames": 180,
+      "fps": 10.0,
+      "durationSec": 18.0,
+      "anomalousFrames": 120,
+      "posterFrame": 120,
+      "posterBoxes": [
+        [
+          0.3167,
+          0.475,
+          0.0889,
+          0.15
+        ]
+      ],
+      "truthRanges": [
+        [
+          60,
+          179
+        ]
+      ],
+      "video": "/datasets/ped2/test001.mp4",
+      "poster": "/datasets/ped2/test001.jpg",
+      "boxes": "/datasets/ped2/test001.boxes.json"
+    },
+    {
+      "id": "Test002",
+      "slug": "test002",
+      "camera": "CAM 02",
+      "frames": 180,
+      "fps": 10.0,
+      "durationSec": 18.0,
+      "anomalousFrames": 86,
+      "posterFrame": 137,
+      "posterBoxes": [
+        [
+          0.3611,
+          0.6583,
+          0.1,
+          0.1375
+        ]
+      ],
+      "truthRanges": [
+        [
+          94,
+          179
+        ]
+      ],
+      "video": "/datasets/ped2/test002.mp4",
+      "poster": "/datasets/ped2/test002.jpg",
+      "boxes": "/datasets/ped2/test002.boxes.json"
+    },
+    {
+      "id": "Test003",
+      "slug": "test003",
+      "camera": "CAM 03",
+      "frames": 150,
+      "fps": 10.0,
+      "durationSec": 15.0,
+      "anomalousFrames": 146,
+      "posterFrame": 73,
+      "posterBoxes": [
+        [
+          0.575,
+          0.4792,
+          0.1,
+          0.1208
+        ],
+        [
+          0.7083,
+          0.6917,
+          0.0833,
+          0.1583
+        ]
+      ],
+      "truthRanges": [
+        [
+          0,
+          145
+        ]
+      ],
+      "video": "/datasets/ped2/test003.mp4",
+      "poster": "/datasets/ped2/test003.jpg",
+      "boxes": "/datasets/ped2/test003.boxes.json"
+    },
+    {
+      "id": "Test004",
+      "slug": "test004",
+      "camera": "CAM 04",
+      "frames": 180,
+      "fps": 10.0,
+      "durationSec": 18.0,
+      "anomalousFrames": 150,
+      "posterFrame": 105,
+      "posterBoxes": [
+        [
+          0.575,
+          0.6042,
+          0.2333,
+          0.2375
+        ]
+      ],
+      "truthRanges": [
+        [
+          30,
+          179
+        ]
+      ],
+      "video": "/datasets/ped2/test004.mp4",
+      "poster": "/datasets/ped2/test004.jpg",
+      "boxes": "/datasets/ped2/test004.boxes.json"
+    },
+    {
+      "id": "Test005",
+      "slug": "test005",
+      "camera": "CAM 05",
+      "frames": 150,
+      "fps": 10.0,
+      "durationSec": 15.0,
+      "anomalousFrames": 129,
+      "posterFrame": 64,
+      "posterBoxes": [
+        [
+          0.2917,
+          0.6417,
+          0.125,
+          0.1458
+        ]
+      ],
+      "truthRanges": [
+        [
+          0,
+          128
+        ]
+      ],
+      "video": "/datasets/ped2/test005.mp4",
+      "poster": "/datasets/ped2/test005.jpg",
+      "boxes": "/datasets/ped2/test005.boxes.json"
+    },
+    {
+      "id": "Test006",
+      "slug": "test006",
+      "camera": "CAM 06",
+      "frames": 180,
+      "fps": 10.0,
+      "durationSec": 18.0,
+      "anomalousFrames": 159,
+      "posterFrame": 79,
+      "posterBoxes": [
+        [
+          0.1194,
+          0.4125,
+          0.1028,
+          0.1208
+        ],
+        [
+          0.3306,
+          0.6167,
+          0.1167,
+          0.1333
+        ]
+      ],
+      "truthRanges": [
+        [
+          0,
+          158
+        ]
+      ],
+      "video": "/datasets/ped2/test006.mp4",
+      "poster": "/datasets/ped2/test006.jpg",
+      "boxes": "/datasets/ped2/test006.boxes.json"
+    },
+    {
+      "id": "Test007",
+      "slug": "test007",
+      "camera": "CAM 07",
+      "frames": 180,
+      "fps": 10.0,
+      "durationSec": 18.0,
+      "anomalousFrames": 135,
+      "posterFrame": 112,
+      "posterBoxes": [
+        [
+          0.2333,
+          0.4833,
+          0.0778,
+          0.1292
+        ],
+        [
+          0.1861,
+          0.7375,
+          0.0861,
+          0.1667
+        ]
+      ],
+      "truthRanges": [
+        [
+          45,
+          179
+        ]
+      ],
+      "video": "/datasets/ped2/test007.mp4",
+      "poster": "/datasets/ped2/test007.jpg",
+      "boxes": "/datasets/ped2/test007.boxes.json"
+    },
+    {
+      "id": "Test008",
+      "slug": "test008",
+      "camera": "CAM 08",
+      "frames": 180,
+      "fps": 10.0,
+      "durationSec": 18.0,
+      "anomalousFrames": 180,
+      "posterFrame": 90,
+      "posterBoxes": [
+        [
+          0.3611,
+          0.5,
+          0.1361,
+          0.1917
+        ]
+      ],
+      "truthRanges": [
+        [
+          0,
+          179
+        ]
+      ],
+      "video": "/datasets/ped2/test008.mp4",
+      "poster": "/datasets/ped2/test008.jpg",
+      "boxes": "/datasets/ped2/test008.boxes.json"
+    },
+    {
+      "id": "Test009",
+      "slug": "test009",
+      "camera": "CAM 09",
+      "frames": 120,
+      "fps": 10.0,
+      "durationSec": 12.0,
+      "anomalousFrames": 120,
+      "posterFrame": 60,
+      "posterBoxes": [
+        [
+          0.1444,
+          0.6042,
+          0.0972,
+          0.125
+        ]
+      ],
+      "truthRanges": [
+        [
+          0,
+          119
+        ]
+      ],
+      "video": "/datasets/ped2/test009.mp4",
+      "poster": "/datasets/ped2/test009.jpg",
+      "boxes": "/datasets/ped2/test009.boxes.json"
+    },
+    {
+      "id": "Test010",
+      "slug": "test010",
+      "camera": "CAM 10",
+      "frames": 150,
+      "fps": 10.0,
+      "durationSec": 15.0,
+      "anomalousFrames": 150,
+      "posterFrame": 75,
+      "posterBoxes": [
+        [
+          0.3917,
+          0.5125,
+          0.1111,
+          0.1583
+        ]
+      ],
+      "truthRanges": [
+        [
+          0,
+          149
+        ]
+      ],
+      "video": "/datasets/ped2/test010.mp4",
+      "poster": "/datasets/ped2/test010.jpg",
+      "boxes": "/datasets/ped2/test010.boxes.json"
+    },
+    {
+      "id": "Test011",
+      "slug": "test011",
+      "camera": "CAM 11",
+      "frames": 180,
+      "fps": 10.0,
+      "durationSec": 18.0,
+      "anomalousFrames": 180,
+      "posterFrame": 90,
+      "posterBoxes": [
+        [
+          0.3972,
+          0.375,
+          0.1139,
+          0.1458
+        ],
+        [
+          0.8472,
+          0.3875,
+          0.0444,
+          0.1375
+        ]
+      ],
+      "truthRanges": [
+        [
+          0,
+          179
+        ]
+      ],
+      "video": "/datasets/ped2/test011.mp4",
+      "poster": "/datasets/ped2/test011.jpg",
+      "boxes": "/datasets/ped2/test011.boxes.json"
+    },
+    {
+      "id": "Test012",
+      "slug": "test012",
+      "camera": "CAM 12",
+      "frames": 180,
+      "fps": 10.0,
+      "durationSec": 18.0,
+      "anomalousFrames": 93,
+      "posterFrame": 133,
+      "posterBoxes": [
+        [
+          0.1694,
+          0.475,
+          0.0528,
+          0.1375
+        ]
+      ],
+      "truthRanges": [
+        [
+          87,
+          179
+        ]
+      ],
+      "video": "/datasets/ped2/test012.mp4",
+      "poster": "/datasets/ped2/test012.jpg",
+      "boxes": "/datasets/ped2/test012.boxes.json"
+    }
+  ]
+}
